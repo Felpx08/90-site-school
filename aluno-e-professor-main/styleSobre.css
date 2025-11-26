@@ -164,3 +164,28 @@ body {
 .socials img:hover {
   transform: scale(1.3);
 }
+
+    /* Estilos para o link <a> parecer um botão */
+    .back-to-login {
+        background-color: #a7c0f0; 
+        color: white;
+        border: none;
+        padding: 10px 25px;
+        border-radius: 8px;
+        cursor: pointer;
+        font-size: 16px;
+        margin-top: 30px;
+        transition: background-color 0.3s;
+        font-weight: bold;
+        text-decoration: none; /* Remove o sublinhado padrão do link */
+        display: inline-block; /* Permite aplicar padding e margem como um bloco */
+    }
+
+    .back-to-login:hover {
+        background-color: #79a1e0;
+    }
+    
+    footer {
+        text-align: center;
+        padding: 20px;
+    }
